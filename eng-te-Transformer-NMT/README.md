@@ -21,7 +21,6 @@ Hey there! Welcome to this project where I'm building a Transformer model from s
    - [Projection Layer](#projection-layer)  
 6. [Putting It All Together](#putting-it-all-together)  
 7. [Folder Structure](#folder-structure)  
-8. [Author & Contact](#author--contact)  
 
 
 ---
