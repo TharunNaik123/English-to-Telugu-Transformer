@@ -548,13 +548,6 @@ transformer_project/
 
 
 
----
-
-## author--contact
-
-Made with ❤️ by [M.SRIKAR VARDHAN](https://github.com/M-SRIKAR-VARDHAN/)  
-[📂 GitHub Repository](https://github.com/M-SRIKAR-VARDHAN/eng-te-Transformer-NMT)
-
 
 
 
